@@ -1,407 +1,407 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-28T17:00:22.088Z",
+  "updated": "2026-12-29T15:15:57.064Z",
   "count": 50,
   "data": [
     {
-      "code": "4195",
-      "name": "基米-創",
-      "sector": "生技醫療業",
-      "price": "12.65",
+      "code": "2033",
+      "name": "佳大",
+      "sector": "鋼鐵工業",
+      "price": "78.10",
       "change": "10.00",
-      "volume": "136"
+      "volume": "1441"
     },
     {
-      "code": "6108",
-      "name": "競國",
-      "sector": "電子零組件業",
-      "price": "48.95",
+      "code": "4739",
+      "name": "康普",
+      "sector": "化學工業",
+      "price": "68.20",
       "change": "10.00",
-      "volume": "5706"
+      "volume": "1118"
     },
     {
-      "code": "6142",
-      "name": "友勁",
-      "sector": "通信網路業",
-      "price": "8.93",
+      "code": "2851",
+      "name": "中再保",
+      "sector": "金融保險業",
+      "price": "50.70",
       "change": "9.98",
-      "volume": "825"
-    },
-    {
-      "code": "9103",
-      "name": "美德醫療-DR",
-      "sector": "其他",
-      "price": "5.29",
-      "change": "9.98",
-      "volume": "4244"
-    },
-    {
-      "code": "1325",
-      "name": "恆大",
-      "sector": "塑膠工業",
-      "price": "28.15",
-      "change": "9.96",
-      "volume": "1937"
-    },
-    {
-      "code": "6541",
-      "name": "泰福-KY",
-      "sector": "生技醫療業",
-      "price": "30.35",
-      "change": "9.96",
-      "volume": "278"
-    },
-    {
-      "code": "3017",
-      "name": "奇鋐",
-      "sector": "電腦及週邊設備業",
-      "price": "2325.00",
-      "change": "9.93",
-      "volume": "3234"
-    },
-    {
-      "code": "3653",
-      "name": "健策",
-      "sector": "電子零組件業",
-      "price": "4925.00",
-      "change": "9.93",
-      "volume": "847"
-    },
-    {
-      "code": "4590",
-      "name": "富田-創",
-      "sector": "電機機械",
-      "price": "78.60",
-      "change": "9.93",
-      "volume": "742"
-    },
-    {
-      "code": "6838",
-      "name": "台新藥",
-      "sector": "生技醫療業",
-      "price": "21.05",
-      "change": "9.92",
-      "volume": "969"
+      "volume": "9652"
     },
     {
       "code": "1536",
       "name": "和大",
       "sector": "汽車工業",
-      "price": "42.15",
-      "change": "9.91",
-      "volume": "1606"
+      "price": "46.35",
+      "change": "9.96",
+      "volume": "4902"
     },
     {
-      "code": "2359",
-      "name": "所羅門",
-      "sector": "其他電子業",
-      "price": "122.00",
-      "change": "9.91",
-      "volume": "16420"
+      "code": "8374",
+      "name": "羅昇",
+      "sector": "電機機械",
+      "price": "75.10",
+      "change": "9.96",
+      "volume": "3560"
     },
     {
-      "code": "9919",
-      "name": "康那香",
-      "sector": "其他",
-      "price": "12.20",
-      "change": "9.91",
-      "volume": "1567"
-    },
-    {
-      "code": "5484",
-      "name": "慧友",
+      "code": "6706",
+      "name": "惠特",
       "sector": "光電業",
-      "price": "27.75",
-      "change": "9.90",
-      "volume": "392"
+      "price": "92.80",
+      "change": "9.95",
+      "volume": "2056"
     },
     {
-      "code": "911868",
-      "name": "同方友友-DR",
-      "sector": "其他",
-      "price": "0.78",
-      "change": "9.86",
-      "volume": "1821"
+      "code": "4562",
+      "name": "穎漢",
+      "sector": "電機機械",
+      "price": "29.85",
+      "change": "9.94",
+      "volume": "1857"
+    },
+    {
+      "code": "3311",
+      "name": "閎暉",
+      "sector": "通信網路業",
+      "price": "38.20",
+      "change": "9.93",
+      "volume": "2725"
+    },
+    {
+      "code": "6416",
+      "name": "瑞祺電通",
+      "sector": "通信網路業",
+      "price": "194.50",
+      "change": "9.89",
+      "volume": "18931"
+    },
+    {
+      "code": "4195",
+      "name": "基米-創",
+      "sector": "生技醫療業",
+      "price": "13.90",
+      "change": "9.88",
+      "volume": "371"
+    },
+    {
+      "code": "6541",
+      "name": "泰福-KY",
+      "sector": "生技醫療業",
+      "price": "33.35",
+      "change": "9.88",
+      "volume": "342"
     },
     {
       "code": "2380",
       "name": "虹光",
       "sector": "電腦及週邊設備業",
-      "price": "11.15",
+      "price": "12.25",
+      "change": "9.87",
+      "volume": "436"
+    },
+    {
+      "code": "6994",
+      "name": "富威電力",
+      "sector": "綠能環保",
+      "price": "15.05",
       "change": "9.85",
-      "volume": "381"
+      "volume": "936"
     },
     {
-      "code": "2365",
-      "name": "昆盈",
-      "sector": "電腦及週邊設備業",
-      "price": "25.70",
-      "change": "9.83",
-      "volume": "5904"
-    },
-    {
-      "code": "1604",
-      "name": "聲寶",
-      "sector": "電器電纜",
-      "price": "23.00",
-      "change": "9.79",
-      "volume": "250"
-    },
-    {
-      "code": "2316",
-      "name": "楠梓電",
+      "code": "3593",
+      "name": "力銘",
       "sector": "電子零組件業",
-      "price": "157.00",
-      "change": "9.79",
-      "volume": "7824"
+      "price": "8.84",
+      "change": "9.81",
+      "volume": "16"
     },
     {
-      "code": "7823",
-      "name": "奧義賽博-KY創",
+      "code": "6902",
+      "name": "GOGOLOOK",
       "sector": "數位雲端",
-      "price": "146.00",
-      "change": "9.77",
-      "volume": "379"
+      "price": "146.50",
+      "change": "9.74",
+      "volume": "1376"
     },
     {
-      "code": "1760",
-      "name": "寶齡富錦",
+      "code": "6645",
+      "name": "金萬林-創",
       "sector": "生技醫療業",
-      "price": "53.10",
-      "change": "8.81",
-      "volume": "837"
+      "price": "13.00",
+      "change": "9.70",
+      "volume": "136"
     },
     {
-      "code": "6669",
-      "name": "緯穎",
-      "sector": "電腦及週邊設備業",
-      "price": "1675.00",
+      "code": "2431",
+      "name": "聯昌",
+      "sector": "電子零組件業",
+      "price": "10.80",
+      "change": "9.64",
+      "volume": "431"
+    },
+    {
+      "code": "4108",
+      "name": "懷特",
+      "sector": "生技醫療業",
+      "price": "12.25",
       "change": "8.41",
-      "volume": "7035"
+      "volume": "1331"
     },
     {
-      "code": "3036",
-      "name": "文曄",
-      "sector": "電子通路業",
-      "price": "214.50",
-      "change": "8.33",
-      "volume": "20890"
+      "code": "9935",
+      "name": "慶豐富",
+      "sector": "居家生活",
+      "price": "21.95",
+      "change": "8.40",
+      "volume": "1752"
     },
     {
-      "code": "1732",
-      "name": "毛寶",
-      "sector": "化學工業",
-      "price": "24.90",
-      "change": "8.26",
-      "volume": "986"
-    },
-    {
-      "code": "8249",
-      "name": "菱光",
-      "sector": "電子零組件業",
-      "price": "32.75",
-      "change": "8.26",
-      "volume": "900"
-    },
-    {
-      "code": "3702",
-      "name": "大聯大",
-      "sector": "電子通路業",
-      "price": "94.70",
-      "change": "8.23",
-      "volume": "44763"
-    },
-    {
-      "code": "4178",
-      "name": "永笙-KY",
+      "code": "7803",
+      "name": "雲象科技-創",
       "sector": "生技醫療業",
-      "price": "16.60",
-      "change": "8.14",
-      "volume": "1190"
+      "price": "12.85",
+      "change": "7.98",
+      "volume": "215"
     },
     {
-      "code": "2105",
-      "name": "正新",
-      "sector": "橡膠工業",
-      "price": "29.95",
-      "change": "8.12",
-      "volume": "49572"
+      "code": "6128",
+      "name": "上福",
+      "sector": "電腦及週邊設備業",
+      "price": "16.35",
+      "change": "7.57",
+      "volume": "313"
     },
     {
-      "code": "5388",
-      "name": "中磊",
-      "sector": "通信網路業",
-      "price": "109.50",
-      "change": "7.35",
-      "volume": "77545"
+      "code": "2379",
+      "name": "瑞昱",
+      "sector": "半導體業",
+      "price": "890.00",
+      "change": "7.23",
+      "volume": "12019"
     },
     {
-      "code": "2464",
-      "name": "盟立",
-      "sector": "其他電子業",
-      "price": "188.50",
-      "change": "7.10",
-      "volume": "43172"
+      "code": "2374",
+      "name": "佳能",
+      "sector": "光電業",
+      "price": "63.80",
+      "change": "6.87",
+      "volume": "36562"
     },
     {
-      "code": "8996",
-      "name": "高力",
+      "code": "1597",
+      "name": "直得",
       "sector": "電機機械",
-      "price": "1215.00",
-      "change": "7.05",
-      "volume": "3367"
+      "price": "132.00",
+      "change": "6.45",
+      "volume": "8142"
     },
     {
-      "code": "2301",
-      "name": "光寶科",
+      "code": "2466",
+      "name": "冠西電",
+      "sector": "光電業",
+      "price": "388.50",
+      "change": "6.44",
+      "volume": "2854"
+    },
+    {
+      "code": "4938",
+      "name": "和碩",
       "sector": "電腦及週邊設備業",
-      "price": "215.00",
-      "change": "6.97",
-      "volume": "17946"
+      "price": "89.20",
+      "change": "6.44",
+      "volume": "13980"
     },
     {
-      "code": "3443",
-      "name": "創意",
-      "sector": "半導體業",
-      "price": "6445.00",
-      "change": "6.88",
-      "volume": "1713"
-    },
-    {
-      "code": "2388",
-      "name": "威盛",
-      "sector": "半導體業",
-      "price": "53.10",
-      "change": "6.84",
-      "volume": "2984"
-    },
-    {
-      "code": "4133",
-      "name": "亞諾法",
+      "code": "6796",
+      "name": "晉弘",
       "sector": "生技醫療業",
-      "price": "19.90",
-      "change": "6.70",
-      "volume": "376"
-    },
-    {
-      "code": "6805",
-      "name": "富世達",
-      "sector": "電子零組件業",
-      "price": "1200.00",
-      "change": "6.67",
-      "volume": "1574"
-    },
-    {
-      "code": "6890",
-      "name": "來億-KY",
-      "sector": "運動休閒",
-      "price": "120.00",
-      "change": "6.67",
-      "volume": "2951"
-    },
-    {
-      "code": "9802",
-      "name": "鈺齊-KY",
-      "sector": "運動休閒",
-      "price": "69.00",
-      "change": "6.48",
-      "volume": "1449"
-    },
-    {
-      "code": "6965",
-      "name": "中傑-KY",
-      "sector": "運動休閒",
-      "price": "59.80",
-      "change": "6.41",
-      "volume": "61"
-    },
-    {
-      "code": "2345",
-      "name": "智邦",
-      "sector": "通信網路業",
-      "price": "1590.00",
-      "change": "6.35",
-      "volume": "4709"
-    },
-    {
-      "code": "7710",
-      "name": "東擎科技",
-      "sector": "電腦及週邊設備業",
-      "price": "139.00",
-      "change": "6.11",
-      "volume": "914"
-    },
-    {
-      "code": "3447",
-      "name": "展達",
-      "sector": "通信網路業",
-      "price": "24.50",
-      "change": "6.06",
-      "volume": "1632"
-    },
-    {
-      "code": "02001L",
-      "name": "富邦蘋果正二N",
-      "sector": "其他",
-      "price": "66.95",
-      "change": "5.93",
-      "volume": "107"
+      "price": "44.65",
+      "change": "6.31",
+      "volume": "15"
     },
     {
       "code": "2059",
       "name": "川湖",
       "sector": "電子零組件業",
-      "price": "5525.00",
-      "change": "5.84",
-      "volume": "323"
+      "price": "5870.00",
+      "change": "6.24",
+      "volume": "625"
     },
     {
-      "code": "7861",
-      "name": "貝爾威勒",
-      "sector": "電子零組件業",
-      "price": "440.00",
-      "change": "5.77",
-      "volume": "427"
+      "code": "7610",
+      "name": "聯友金屬-創",
+      "sector": "綠能環保",
+      "price": "820.00",
+      "change": "5.94",
+      "volume": "994"
     },
     {
-      "code": "4569",
-      "name": "六方科-KY",
+      "code": "4590",
+      "name": "富田-創",
+      "sector": "電機機械",
+      "price": "83.20",
+      "change": "5.85",
+      "volume": "2228"
+    },
+    {
+      "code": "7835",
+      "name": "永悅健康-創",
+      "sector": "數位雲端",
+      "price": "9.70",
+      "change": "5.66",
+      "volume": "19"
+    },
+    {
+      "code": "4540",
+      "name": "全球傳動",
+      "sector": "電機機械",
+      "price": "71.90",
+      "change": "5.58",
+      "volume": "41625"
+    },
+    {
+      "code": "1447",
+      "name": "力鵬",
+      "sector": "紡織纖維",
+      "price": "6.18",
+      "change": "5.28",
+      "volume": "829"
+    },
+    {
+      "code": "6887",
+      "name": "寶綠特-KY",
+      "sector": "綠能環保",
+      "price": "30.10",
+      "change": "5.24",
+      "volume": "34"
+    },
+    {
+      "code": "2397",
+      "name": "友通",
+      "sector": "電腦及週邊設備業",
+      "price": "70.40",
+      "change": "5.23",
+      "volume": "1624"
+    },
+    {
+      "code": "2241",
+      "name": "艾姆勒",
       "sector": "汽車工業",
-      "price": "130.00",
-      "change": "5.69",
-      "volume": "120"
+      "price": "27.70",
+      "change": "5.12",
+      "volume": "342"
     },
     {
-      "code": "6657",
-      "name": "華安",
-      "sector": "生技醫療業",
-      "price": "34.45",
-      "change": "5.67",
-      "volume": "565"
+      "code": "1721",
+      "name": "國慶科技",
+      "sector": "化學工業",
+      "price": "14.70",
+      "change": "5.00",
+      "volume": "518"
     },
     {
-      "code": "2474",
-      "name": "可成",
+      "code": "3008",
+      "name": "大立光",
+      "sector": "光電業",
+      "price": "4060.00",
+      "change": "4.91",
+      "volume": "1665"
+    },
+    {
+      "code": "4555",
+      "name": "氣立",
+      "sector": "電機機械",
+      "price": "40.05",
+      "change": "4.84",
+      "volume": "401"
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "sector": "電腦及週邊設備業",
+      "price": "2435.00",
+      "change": "4.73",
+      "volume": "4310"
+    },
+    {
+      "code": "6743",
+      "name": "安普新",
       "sector": "其他電子業",
-      "price": "200.50",
-      "change": "5.53",
-      "volume": "5126"
+      "price": "32.75",
+      "change": "4.63",
+      "volume": "981"
     },
     {
-      "code": "3037",
-      "name": "欣興",
+      "code": "5434",
+      "name": "崇越",
+      "sector": "電子通路業",
+      "price": "415.00",
+      "change": "4.53",
+      "volume": "1853"
+    },
+    {
+      "code": "3036",
+      "name": "文曄",
+      "sector": "電子通路業",
+      "price": "224.00",
+      "change": "4.43",
+      "volume": "28327"
+    },
+    {
+      "code": "8103",
+      "name": "瀚荃",
       "sector": "電子零組件業",
-      "price": "561.00",
-      "change": "5.45",
-      "volume": "31717"
+      "price": "72.20",
+      "change": "4.34",
+      "volume": "888"
     },
     {
-      "code": "3040",
-      "name": "遠見",
-      "sector": "其他",
-      "price": "15.50",
-      "change": "5.44",
-      "volume": "939"
+      "code": "2483",
+      "name": "百容",
+      "sector": "電子零組件業",
+      "price": "24.50",
+      "change": "4.03",
+      "volume": "269"
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "sector": "電子零組件業",
+      "price": "5120.00",
+      "change": "3.96",
+      "volume": "1840"
+    },
+    {
+      "code": "2376",
+      "name": "技嘉",
+      "sector": "電腦及週邊設備業",
+      "price": "250.50",
+      "change": "3.94",
+      "volume": "13050"
+    },
+    {
+      "code": "6753",
+      "name": "龍德造船",
+      "sector": "航運業",
+      "price": "132.00",
+      "change": "3.94",
+      "volume": "2044"
+    },
+    {
+      "code": "6196",
+      "name": "帆宣",
+      "sector": "其他電子業",
+      "price": "306.00",
+      "change": "3.90",
+      "volume": "1184"
+    },
+    {
+      "code": "1809",
+      "name": "中釉",
+      "sector": "玻璃陶瓷",
+      "price": "28.65",
+      "change": "3.62",
+      "volume": "1345"
     }
   ]
 }
